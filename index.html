@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>컴투컴 | 방송광고 제작·협찬·매체 대행</title>
+<meta name="description" content="컴투컴은 TV·라디오 광고 제작, 방송 협찬과 제작지원(PPL), 매체 집행, 인쇄·프로모션을 하는 광고대행사입니다.">
+<meta property="og:title" content="컴투컴 | 방송광고 제작·협찬·매체 대행">
+<meta property="og:image" content="https://www.comtocomad.co.kr/media/reel.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%231C3279%22/%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%227%22 fill=%22%23FFC940%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;800&display=swap">
+<style>
+:root{color-scheme:light;--paper:#F3F7FF;--ink:#0F1B33;--stone:#FFFFFF;--graphite:#56627A;--hair:#DAE4F4;--sky:#3D8BFF;--deep:#1C3279;--sun:#FFC940;--mute:#1C3279;--pad:clamp(20px,4vw,56px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 'Pretendard Variable',Pretendard,system-ui,sans-serif;letter-spacing:-.012em;word-break:keep-all;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p{margin:0}
+.wrap{max-width:1320px;margin:0 auto;padding:0 var(--pad)}
+.en{font-family:Montserrat,'Pretendard Variable',sans-serif;letter-spacing:-.03em}
+.ph{color:inherit;border-bottom:1.5px dashed #9AA0A8}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 28px;border-radius:999px;font:600 16px/1 'Pretendard Variable',sans-serif;border:1.5px solid transparent;transition:background-color .25s,color .25s,border-color .25s;cursor:pointer}
+.btn.red{background:var(--sun);color:var(--ink)}
+.btn.red:hover{background:var(--deep);color:#FFFFFF}
+.btn.line{border-color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:#FFFFFF}
+a:focus-visible,button:focus-visible{outline:2px solid var(--deep);outline-offset:4px}
+.mv{will-change:transform}
+
+header{position:sticky;top:0;z-index:50;background:rgba(243,247,255,.82);-webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px;flex-wrap:wrap}
+.logo{color:var(--deep);display:flex;align-items:center;gap:9px;font-size:21px;font-weight:800;letter-spacing:-.03em}
+.logo i{width:10px;height:10px;border-radius:50%;background:var(--sky)}
+nav{display:flex;align-items:center;gap:32px;font-size:15px;font-weight:500;flex-wrap:wrap}
+nav a:not(.btn){position:relative;padding:4px 0}
+nav a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1.5px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .3s}
+nav a:not(.btn):hover::after,nav a.on::after{transform:scaleX(1)}
+nav .btn{min-height:42px;padding:0 20px;font-size:14px}
+
+/* type scale: 14 / 17 / 22 / 44 / 96 */
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,26rem);gap:24px 64px;align-items:end}
+.sh h2{font-size:clamp(32px,3.6vw,46px);font-weight:800;line-height:1.22;letter-spacing:-.035em}
+.sh p{color:var(--graphite);font-size:17px}
+.sec{padding:clamp(96px,11vw,160px) 0}
+.stone{background:var(--stone)}
+.sky{background:var(--sky);color:var(--ink)}
+.sky .sh p,.sky p{color:var(--ink)}
+.sky .btn.line{border-color:var(--ink)}
+
+/* hero */
+.hero{position:relative;isolation:isolate;padding:clamp(72px,9vw,128px) 0 56px;overflow:hidden}
+.hero h1{font-size:clamp(44px,6.6vw,96px);font-weight:800;line-height:1.08;letter-spacing:-.05em;transform-origin:left top}
+.hero .sub{margin-top:32px;font-size:clamp(17px,1.4vw,20px);color:var(--graphite);max-width:30em}
+.hero .acts{display:flex;gap:12px;margin-top:40px;flex-wrap:wrap}
+.cue{display:flex;align-items:center;gap:10px;margin-top:56px;font-size:14px;color:var(--graphite)}
+.cue i{display:block;width:1.5px;height:40px;background:linear-gradient(var(--ink) 50%,var(--hair) 50%);background-size:100% 200%;animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{0%{background-position:0 100%}100%{background-position:0 -100%}}
+
+/* pinned sections */
+.pin{position:relative}
+.stick{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;align-items:center;justify-content:center}
+#reel{height:340vh}
+.mosaic{display:grid;grid-template-columns:1fr 2.4fr 1fr;grid-template-rows:1fr 2.2fr 1fr;gap:10px;width:min(1120px,90vw);aspect-ratio:16/9.6;transform-origin:50% 50%}
+.tile{position:relative;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;padding:14px 16px;color:#FFFFFF}
+.tile video,.in video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;background:var(--ink)}
+.tile::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to top,rgba(0,0,0,.62),rgba(0,0,0,0) 58%)}
+.wthumb .in::before,.pthumb .in::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to bottom,rgba(0,0,0,.32),rgba(0,0,0,0) 34%)}
+.in svg,.tile svg{z-index:2}
+.tile b{position:relative;z-index:2;font-size:14px;font-weight:600;line-height:1.35}
+.tile small{position:relative;z-index:2;font-size:12px;color:rgba(255,255,255,.6)}
+.tile.center{background:var(--ink)}
+.tile.center .live{position:absolute;left:18px;top:16px}
+.live{z-index:2;display:flex;align-items:center;gap:8px;color:#FFFFFF;font:800 13px/1 Montserrat,sans-serif;letter-spacing:.04em}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 4px rgba(255,201,64,.28)}
+.reelcap{position:absolute;left:var(--pad);bottom:7vh;color:#FFFFFF;opacity:0;pointer-events:none}
+.reelcap b{display:block;font:800 clamp(40px,6vw,88px)/1 Montserrat,sans-serif;letter-spacing:-.04em}
+.reelcap span{display:block;margin-top:12px;font-size:18px;color:rgba(255,255,255,.78)}
+
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:64px;border-top:1.5px solid var(--ink)}
+.nums div{padding:28px 24px 0 0;display:flex;flex-direction:column;gap:6px}
+.nums div+div{padding-left:24px;border-left:1px solid var(--hair)}
+.nums b{font-size:clamp(32px,3.4vw,44px);font-weight:700;letter-spacing:-.03em;align-self:flex-start}
+.nums span{font-size:15px;color:var(--graphite)}
+
+/* services as rows */
+.svcs{margin-top:64px;border-top:1.5px solid var(--ink)}
+.svc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.6fr) minmax(0,.9fr);gap:24px 48px;align-items:baseline;padding:32px 0;border-bottom:1px solid var(--hair);transition:padding .35s}
+.svc h3{font-size:clamp(22px,2vw,28px);font-weight:700;letter-spacing:-.03em}
+.svc p{color:var(--graphite)}
+.svc span{font-size:15px;text-align:right}
+.svc:hover{padding-left:16px}
+.svc:hover h3{color:var(--deep)}
+
+/* works horizontal */
+#works .stick{flex-direction:column;align-items:stretch;justify-content:center;gap:48px}
+.worksHead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;width:100%}
+.worksHead h2{font-size:clamp(32px,3.6vw,46px);font-weight:800;letter-spacing:-.035em;line-height:1.2}
+.track{display:flex;gap:24px;padding:0 var(--pad);width:max-content}
+.wcard{flex:0 0 clamp(260px,24vw,340px);display:flex;flex-direction:column;gap:6px}
+.wthumb{position:relative;aspect-ratio:4/5;border-radius:14px;overflow:hidden;margin-bottom:10px}
+.wthumb .in,.pthumb .in{position:absolute;inset:-8%;display:flex;align-items:center;justify-content:center}
+.tag{position:absolute;left:14px;top:14px;z-index:3;font-size:12px;font-weight:600;color:#FFFFFF;background:rgba(255,255,255,.16);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);padding:5px 11px;border-radius:999px}
+.wcard b,.pcard b{font-size:18px;font-weight:700;letter-spacing:-.025em}
+.meta{display:flex;gap:10px;font-size:14px;color:var(--graphite)}
+.meta span+span::before{content:"";display:inline-block;width:1px;height:10px;background:var(--hair);margin-right:10px;vertical-align:0}
+.wbar{height:1.5px;background:var(--hair);margin:0 var(--pad)}
+.wbar i{display:block;height:100%;width:0;background:var(--sky)}
+
+/* programs */
+.onair{padding:clamp(80px,9vw,120px) 0;overflow:hidden}
+.onair .sh{margin-bottom:48px}
+.row{display:flex;width:max-content;white-space:nowrap}
+.row span{font-size:clamp(34px,4.4vw,64px);font-weight:800;letter-spacing:-.04em;line-height:1.25;padding-right:.9em}
+.row span::after{content:"";display:inline-block;width:.18em;height:.18em;border-radius:50%;background:var(--red);margin-left:.9em;vertical-align:.25em;background:var(--mute)}
+.row.ghost span{color:transparent;-webkit-text-stroke:1.2px var(--deep)}
+.row.ghost span::after{background:var(--deep)}
+
+/* industries */
+.inds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 64px;margin-top:64px;border-top:1.5px solid var(--ink)}
+.ind{display:grid;grid-template-columns:minmax(0,11rem) minmax(0,1fr);gap:16px;padding:24px 0;border-bottom:1px solid var(--hair)}
+.ind b{font-weight:700}
+.ind span{color:var(--graphite);font-size:16px}
+
+/* process: real sequence, so numbered */
+.steps{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px;margin-top:64px;padding-top:32px}
+.steps .rail{position:absolute;left:0;right:0;top:0;height:1.5px;background:var(--hair)}
+.steps .rail i{display:block;height:100%;width:0;background:var(--sky)}
+.step{display:flex;flex-direction:column;gap:8px}
+.step em{font:500 14px Montserrat,sans-serif;font-style:normal;color:var(--graphite)}
+.step b{font-size:19px;font-weight:700;letter-spacing:-.02em}
+.step span{font-size:15px;color:var(--graphite)}
+
+/* cta */
+.cta{position:relative;overflow:hidden;padding:clamp(140px,16vw,220px) 0}
+.cta .in{position:relative;display:flex;flex-direction:column;align-items:center;gap:24px;text-align:center}
+.cta h2{font-size:clamp(40px,5.6vw,80px);font-weight:800;letter-spacing:-.05em;line-height:1.1}
+.cta p{font-size:19px;color:var(--graphite)}
+
+footer{padding:56px 0 72px;border-top:1px solid var(--hair);font-size:14px;line-height:1.9;color:var(--graphite)}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer .logo{color:var(--ink);margin-bottom:12px}
+
+/* portfolio view */
+.pfHero{padding:clamp(72px,9vw,120px) 0 48px}
+.pfHero h1{font-size:clamp(44px,6.4vw,96px);font-weight:800;letter-spacing:-.05em;line-height:1.08;transform-origin:left bottom}
+.pfHero p{margin-top:24px;font-size:18px;color:var(--graphite);max-width:34em}
+.tabs{position:sticky;top:76px;z-index:40;background:rgba(243,247,255,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--hair)}
+.tabs .wrap{display:flex;gap:28px;flex-wrap:wrap;align-items:center}
+.tab{position:relative;min-height:56px;padding:0;border:0;background:none;font:500 16px 'Pretendard Variable',sans-serif;color:var(--graphite);cursor:pointer}
+.tab::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--sky);transform:scaleX(0);transition:transform .3s}
+.tab.on{color:var(--ink);font-weight:700}
+.tab.on::after{transform:scaleX(1)}
+.cnt{margin-left:auto;font-size:14px;color:var(--graphite)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 24px;padding:56px 0 140px}
+.pcard{display:flex;flex-direction:column;gap:6px;transform-origin:50% 100%}
+.pthumb{position:relative;aspect-ratio:16/10;border-radius:12px;overflow:hidden;margin-bottom:10px}
+.audio{position:absolute;left:16px;right:16px;bottom:16px;z-index:3;display:flex;align-items:center;gap:12px;background:rgba(0,0,0,.4);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-radius:999px;padding:8px 14px}
+.audio span{flex:1;height:2px;background:rgba(255,255,255,.3)}
+.audio span i{display:block;width:30%;height:2px;background:#FFFFFF}
+.audio em{font-style:normal;font-size:12px;color:#FFFFFF}
+.band{padding:clamp(80px,9vw,120px) 0;background:var(--deep);color:#FFFFFF}
+.band .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.band h2{font-size:clamp(28px,3.4vw,44px);font-weight:800;letter-spacing:-.04em}
+[hidden]{display:none!important}
+
+@media(max-width:960px){
+nav{gap:18px}
+.sh,.svc{grid-template-columns:minmax(0,1fr)}
+.svc span{text-align:left}
+.nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+.nums div:nth-child(3){padding-left:0;border-left:0}
+.inds{grid-template-columns:minmax(0,1fr)}
+.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid{grid-template-columns:minmax(0,1fr)}
+}
+/* reduced motion: nothing pinned or moved by scroll */
+.still #reel,.still #works{height:auto!important}
+.still .stick{position:static;height:auto;padding:56px 0}
+.still #works .track{overflow-x:auto;max-width:100%}
+.still .reelcap{opacity:1;position:static;color:var(--ink);margin-top:32px;padding:0 var(--pad)}
+.still .reelcap span{color:var(--graphite)}
+.still .cue i{animation:none}
+.still .row{flex-wrap:wrap;width:auto;white-space:normal;padding:0 var(--pad)}
+.still .row span:nth-child(n+11){display:none}
+.still .svc:hover{padding-left:0}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="logo" href="#"><i></i>컴투컴</a>
+<nav>
+<a href="#about">회사소개</a>
+<a href="#services">서비스</a>
+<a href="#portfolio" id="navPf">포트폴리오</a>
+<a href="#contact">문의</a>
+<a href="#contact" class="btn red">광고 문의하기</a>
+</nav>
+</div>
+</header>
+
+<main id="home">
+<section class="hero">
+<div class="wrap">
+<h1 class="mv" data-fx="heroTitle">실제로 방송에 나가는<br>광고를 만듭니다.</h1>
+<p class="sub">TV·라디오 광고 제작부터 방송 협찬, 매체 집행까지 한 팀이 끝까지 맡습니다.</p>
+<div class="acts"><a href="#contact" class="btn red">광고 문의하기</a><a href="#portfolio" class="btn line">작업 보기</a></div>
+<div class="cue"><i></i>스크롤하면 실제 방송 광고가 화면 가득 커집니다</div>
+</div>
+</section>
+
+<section id="reel" class="pin" aria-label="쇼릴">
+<div class="stick">
+<div class="mosaic mv" id="mosaic"></div>
+<div class="reelcap" id="reelcap"><b class="en">On air</b><span>방송에 나간 그대로, 컴투컴의 쇼릴</span></div>
+</div>
+</section>
+
+<section id="about" class="sec">
+<div class="wrap">
+<div class="sh"><h2>한 팀이 기획부터 송출까지 맡아 온 시간</h2><p>회사 연혁과 실제 숫자를 받으면 이 자리에 넣습니다.</p></div>
+<div class="nums" id="nums" hidden></div>
+</div>
+</section>
+
+<section id="services" class="sec stone">
+<div class="wrap">
+<div class="sh"><h2>광고가 사람에게 닿는 자리를 모두 기획합니다</h2><p>방송광고 제작, 협찬, 매체 집행, 인쇄와 프로모션까지 한 곳에서 맡깁니다.</p></div>
+<div class="svcs" id="svcs"></div>
+</div>
+</section>
+
+<section id="works" class="pin">
+<div class="stick">
+<div class="wrap worksHead">
+<h2>방송에 나간 대표 작업</h2>
+<a href="#portfolio" class="btn line">전체 작업 보기</a>
+</div>
+<div class="track mv" id="track"></div>
+<div class="wbar" aria-hidden="true"><i id="wbar"></i></div>
+</div>
+</section>
+
+<section class="onair sky">
+<div class="wrap"><div class="sh"><h2>함께한 프로그램</h2><p>방송 협찬과 드라마·예능 제작지원으로 함께했습니다.</p></div></div>
+<div class="row mv" id="row1"></div>
+<div class="row ghost mv" id="row2" aria-hidden="true"></div>
+</section>
+
+<section class="sec">
+<div class="wrap">
+<div class="sh"><h2>우리 업종도 해봤을까?</h2><p>업종별로 함께한 광고주입니다. 비슷한 사례부터 보여드립니다.</p></div>
+<div class="inds" id="inds"></div>
+</div>
+</section>
+
+<section class="sec" style="padding-top:0">
+<div class="wrap">
+<div class="sh"><h2>심의부터 송출까지 대신 챙깁니다</h2><p>처음 방송광고를 하는 광고주도 순서대로 따라오시면 됩니다.</p></div>
+<div class="steps" id="stepsBox"><div class="rail"><i id="stepRail"></i></div></div>
+</div>
+</section>
+
+<section id="contact" class="cta sky">
+<div class="wrap in">
+<h2 class="mv" data-fx="ctaTitle">방송광고,<br>처음이어도 괜찮습니다.</h2>
+<p>예산과 시기만 알려주시면 맞는 방법을 제안드립니다.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:8px">
+<a href="#contact" class="btn red">광고 문의하기</a>
+<span class="btn line">전화&nbsp;02-2646-9211</span>
+</div>
+</div>
+</section>
+</main>
+
+<main id="pf" hidden>
+<section class="pfHero">
+<div class="wrap">
+<h1 class="mv" data-fx="pfTitle">방송에 나간 그대로<br>보고 들어보세요</h1>
+<p>TV 광고, 라디오·CM송, 방송 협찬, 드라마·예능 제작지원, 인쇄, 프로모션 작업을 매체별로 모았습니다.</p>
+</div>
+</section>
+<div class="tabs"><div class="wrap" id="tabs"></div></div>
+<div class="wrap"><div class="grid" id="grid"></div></div>
+<section class="band"><div class="wrap"><h2>이런 광고, 우리도 할 수 있을까요?</h2><a href="#contact" class="btn red">광고 문의하기</a></div></section>
+</main>
+
+<footer>
+<div class="wrap">
+<div><div class="logo"><i></i>컴투컴</div>
+주소 서울시 마포구 방울내로11길 8, 2층<br>
+전화 02-2646-9211&ensp;팩스 02-2646-9212&ensp;이메일 comtocomad@naver.com</div>
+<div style="display:flex;gap:28px;align-items:flex-start;flex-wrap:wrap"><a href="#about">회사소개</a><a href="#services">서비스</a><a href="#portfolio">포트폴리오</a><a href="#contact">문의</a></div>
+</div>
+</footer>
+
+<script>
+{
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const G = { tv: '#1C3279', radio: '#1C3279', spon: '#1C3279', ppl: '#1C3279', print: '#1C3279', promo: '#1C3279' };
+const VID = { '코오롱하늘채 퍼스트클래스': 'kolon', '삼성디지털프라자 군산본점': 'samsung', 'MBC 가족관계증명서': 'mbcfam', '유닉스 글로벌 CF': 'unix', '울진 뮤직팜페스티벌 2022': 'uljin', '한국침례신학대학교': 'kbtus', 'KBS 6시내고향': 'kbs6', 'tvN 유퀴즈온더블럭': 'yuquiz', '식판천사': 'sikpan', 'KBS 사랑이온다': 'sarang', '경동대학교 20초': 'kyungdong', '얼룩e': 'eolruk' };
+const vtag = k => '<video src="media/' + k + '.mp4" poster="media/' + k + '.jpg" muted loop playsinline preload="none" aria-hidden="true"></video>';
+const PLAY = '<svg style="position:relative" width="52" height="52" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="none" stroke="#FFFFFF" stroke-opacity=".55"/><path d="M20 16l12 8-12 8z" fill="#FFFFFF"/></svg>';
+const IMG = '<svg style="position:relative" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="1.4" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>';
+const works = [
+  ['tv', 'TV 30초', '코오롱하늘채 퍼스트클래스', '아파트 분양 · 2021'],
+  ['tv', 'TV 30초', '삼성디지털프라자 군산본점', '가전 매장'],
+  ['ppl', '제작지원', 'MBC 가족관계증명서', '드라마 PPL'],
+  ['ppl', '제작지원', 'tvN 유퀴즈온더블럭', '예능 PPL · 2026'],
+  ['ppl', '제작지원', 'KBS 사랑이온다', '드라마 PPL'],
+  ['tv', 'TV 30초', '울진 뮤직팜페스티벌 2022', '한수원 지역 축제 · 2022'],
+  ['tv', 'TV 30초', '유닉스 글로벌 CF', '생활가전 · 2025'],
+  ['spon', '방송 협찬', 'KBS 6시내고향', '프로그램 협찬 · 2025'],
+  ['tv', 'TV 20초', '경동대학교 20초', '대학 · 2023']
+];
+const stats = [
+  ['방송광고 경력', '[OO]년', 'linear-gradient(120deg,#2457FF,#6FB2FF)'],
+  ['누적 제작 편수', '[OOO]편', 'linear-gradient(120deg,#D42A22,#FF8E72)'],
+  ['함께한 광고주', '[OOO]곳', 'linear-gradient(120deg,#FFB000,#FFE27A)'],
+  ['협찬·제작지원 프로그램', '[OO]개', 'linear-gradient(120deg,#0E9F7E,#72E3C4)']
+];
+const svcs = [
+  ['01', '방송광고 제작', 'TV 광고, 라디오 광고, CM송·로고송, 숏폼·유튜브 편집본까지 만듭니다.', 'TV 88편 · 라디오 28편', '#EEF2FF', false],
+  ['02', '방송 협찬·제작지원', '프로그램 협찬 고지부터 드라마·예능 제작지원(PPL)까지 연결합니다.', '협찬 17편 · 제작지원 17편', '#FFEDEB', false],
+  ['03', '매체 집행', '지상파, 케이블, IPTV, 라디오, KTX 등 교통매체에 맞춰 송출합니다.', '', '#FFF6DA', false],
+  ['04', '인쇄·프로모션', '신문·잡지·지하철 광고, 전단, 박람회와 캠페인을 기획합니다.', '인쇄 18편 · 프로모션 14건', '#E9F8F1', false]
+];
+const programs = ['KBS 6시내고향', 'tvN 유퀴즈온더블럭', 'MBC 전지적참견시점', 'MBN 알토란', 'KBS 생생정보', 'KBS 사랑이온다', 'tvN 도깨비', 'tvN 미스터션샤인', 'MBN 나는자연인이다', 'KBS 박명수의 라디오쇼'];
+const inds = [
+  ['아파트 분양', '두산위브, 코오롱하늘채, 반도유보라, 더샵, 호반써밋'],
+  ['대학·교육', '한국침례신학대학교, 경동대학교, 서원대학교'],
+  ['공공기관·지자체·축제', '안전보건공단, 경기도의회, 울진 뮤직팜페스티벌'],
+  ['외식·프랜차이즈', '족발 신선생, 이태리 부대찌개, 경복궁 한정식'],
+  ['유통·생활용품', '유닉스 글로벌, 삼성디지털프라자, 식판천사']
+];
+const steps = [
+  ['STEP 1', '상담', '목표, 예산, 시기를 듣습니다'], ['STEP 2', '기획·카피', '매체 전략과 콘티를 짭니다'],
+  ['STEP 3', '제작', '촬영, 편집, 성우 녹음'], ['STEP 4', '방송 심의', '심의 접수와 수정 대응'],
+  ['STEP 5', '송출·집행', '매체별 소재로 송출합니다'], ['STEP 6', '결과 보고', '집행 결과를 정리해 드립니다']
+];
+const CATS = [['all', '전체'], ['tv', 'TV 광고'], ['radio', '라디오·CM송'], ['spon', '방송 협찬'], ['ppl', '제작지원·PPL'], ['print', '인쇄'], ['promo', '프로모션']];
+const TOTAL = { all: 182, tv: 88, radio: 28, spon: 17, ppl: 17, print: 18, promo: 14 };
+const W = [
+['tv','TV 30초','코오롱하늘채 퍼스트클래스','아파트 분양 · 2021','v'],['tv','TV 30초','삼성디지털프라자 군산본점','가전 매장','v'],
+['ppl','제작지원','MBC 가족관계증명서','드라마','v'],['tv','TV 30초','더샵 동성로 센트리엘','아파트 분양 · 2025','v'],['tv','TV · KTX','중소벤처기업진흥공단','공공기관 · 2026','v'],
+['tv','TV 30초','양산프렌즈 관광여행편','지자체 관광 · 2026','v'],['radio','라디오 20초','2025 경기도의회','공공기관 · 2025','a'],
+['spon','TV 협찬','KBS 6시내고향','프로그램 협찬 · 2025','v'],['ppl','제작지원','tvN 유퀴즈온더블럭','예능 · 2026','v'],
+['tv','TV 30초','두산위브 가좌역 파크뷰','아파트 분양 · 2024','v'],['radio','CM송','족발 신선생 로고송','외식 프랜차이즈','a'],
+['print','신문 전면','구포 반도유보라 부산일보 전면','아파트 분양','i'],['tv','TV 30초','유닉스 글로벌 CF','생활가전 · 2025','v'],
+['spon','라디오 협찬','KBS 박명수의 라디오쇼','프로그램 협찬 · 2026','a'],['ppl','제작지원','MBC 전지적참견시점','예능 · 2026','v'],
+['tv','TV 30초','한국침례신학대학교','대학 · 2024','v'],['radio','CM송','이태리 부대찌개 로고송','외식 프랜차이즈','a'],
+['promo','행사','2013 대한민국에너지대전','전시 · 2013','v'],['tv','TV 30초','울진 뮤직팜페스티벌 2022','지역 축제 · 2022','v'],
+['spon','TV 협찬','MBN 알토란','프로그램 협찬 · 2025','v'],['ppl','제작지원','tvN 미스터션샤인','드라마','v'],
+['print','지하철','마곡골든시티 지하철 광고','분양 · 교통매체','i'],['radio','라디오 20초','금산인삼','농특산물','a'],
+['tv','TV 30초','식판천사','생활용품 · 2024','v'],['promo','캠페인','웅진코웨이 환경의날 캠페인','기업 캠페인','i'],
+['tv','TV 30초','호반써밋 광교메트로','아파트 분양 · 2021','v'],['radio','라디오','경동대학교','대학 · 2023','a'],
+['print','잡지','텐바이텐 잡지광고','유통','i'],['spon','TV 협찬','MBN 나는자연인이다','프로그램 협찬 · 2024','v'],
+['ppl','제작지원','tvN 도깨비','드라마','v'],['promo','행사','유가네 임시완 팬사인회','외식 프랜차이즈','v'],
+['tv','TV 30초','안전보건공단 캠페인','공공기관 · 2018','v'],['print','메뉴판','경복궁 한정식 메뉴판','외식 · 2020','i'],
+['promo','행사','G20 정상회의','국가 행사','i'],['ppl','제작지원','김해가야테마파크','관광지','v'],
+['ppl','제작지원','KBS 사랑이온다','드라마','v'],['tv','TV 30초','얼룩e','생활용품 · 2024','v'],
+['tv','TV 20초','경동대학교 20초','대학 · 2023','v']
+];
+
+
+/* ---------- render ---------- */
+const $ = id => document.getElementById(id);
+const meta = m => '<span class="meta">' + String(m).split(' · ').map(x => '<span>' + esc(x) + '</span>').join('') + '</span>';
+const outer = works.slice(0, 8);
+let mh = '';
+for (let i = 0; i < 9; i++) {
+  if (i === 4) { mh += '<div class="tile center" id="reelTile">' + vtag('reel') + '<span class="live" id="reelLive"><i></i>ON AIR</span></div>'; continue; }
+  const w = outer[i < 4 ? i : i - 1];
+  mh += '<div class="tile" style="background:' + G[w[0]] + '">' + (VID[w[2]] ? vtag(VID[w[2]]) : '') + '<b>' + esc(w[2]) + '</b><small>' + esc(w[1]) + '</small></div>';
+}
+$('mosaic').innerHTML = mh;
+$('nums').innerHTML = stats.map(s => '<div><b class="ph">' + esc(s[1]) + '</b><span>' + esc(s[0]) + '</span></div>').join('');
+$('svcs').innerHTML = svcs.map(s => '<a href="#portfolio" class="svc"><h3>' + esc(s[1]) + '</h3><p>' + esc(s[2]) + '</p><span' + (s[5] ? ' class="ph"' : '') + '>' + esc(s[3]) + '</span></a>').join('');
+$('track').innerHTML = works.map(w => '<a href="#portfolio" class="wcard"><div class="wthumb"><span class="tag">' + esc(w[1]) + '</span><div class="in" style="background:' + G[w[0]] + '">' + (VID[w[2]] ? vtag(VID[w[2]]) : PLAY) + '</div></div><b>' + esc(w[2]) + '</b>' + meta(w[3]) + '</a>').join('');
+const words = list => list.map(p => '<span>' + esc(p) + '</span>').join('');
+$('row1').innerHTML = words(programs) + words(programs) + words(programs);
+const rev = programs.slice().reverse();
+$('row2').innerHTML = words(rev) + words(rev) + words(rev);
+$('inds').innerHTML = inds.map(d => '<div class="ind"><b>' + esc(d[0]) + '</b><span>' + esc(d[1]) + '</span></div>').join('');
+$('stepsBox').insertAdjacentHTML('beforeend', steps.map((s, i) => '<div class="step"><em>' + String(i + 1).padStart(2, '0') + '</em><b>' + esc(s[1]) + '</b><span>' + esc(s[2]) + '</span></div>').join(''));
+
+let cat = 'all';
+function drawPf() {
+  const list = W.filter(r => cat === 'all' || r[0] === cat);
+  $('tabs').innerHTML = CATS.map(c => '<button type="button" class="tab' + (c[0] === cat ? ' on' : '') + '" data-c="' + c[0] + '" aria-pressed="' + (c[0] === cat) + '">' + esc(c[1]) + '</button>').join('') + '<span class="cnt">' + TOTAL[cat] + '편 중 ' + list.length + '편 표시</span>';
+  $('grid').innerHTML = list.map(r => {
+    const inner = VID[r[2]] ? vtag(VID[r[2]]) : r[4] === 'v' ? PLAY : r[4] === 'i' ? IMG : '';
+    const audio = r[4] === 'a' ? '<div class="audio"><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4l10 6-10 6z" fill="#FFFFFF"/></svg><span><i></i></span><em>0:20</em></div>' : '';
+    return '<div class="pcard mv" data-fx="pcard"><div class="pthumb"><span class="tag">' + esc(r[1]) + '</span><div class="in" style="background:' + G[r[0]] + '">' + inner + '</div>' + audio + '</div><b>' + esc(r[2]) + '</b>' + meta(r[3]) + '</div>';
+  }).join('');
+  collect(); tick();
+}
+$('tabs').addEventListener('click', e => {
+  const b = e.target.closest('button[data-c]');
+  if (!b) return;
+  cat = b.dataset.c; drawPf();
+  if (document.querySelector('.tabs').getBoundingClientRect().top <= 80)
+    window.scrollTo({ top: document.querySelector('.pfHero').offsetHeight - 2, behavior: 'auto' });
+});
+
+/* ---------- routing ---------- */
+function route() {
+  const pf = location.hash === '#portfolio';
+  $('home').hidden = pf; $('pf').hidden = !pf;
+  $('navPf').classList.toggle('on', pf);
+  if (!pf && location.hash.length > 1) {
+    const el = document.getElementById(location.hash.slice(1));
+    if (el) requestAnimationFrame(() => el.scrollIntoView());
+  } else window.scrollTo(0, 0);
+  collect(); tick();
+}
+window.addEventListener('hashchange', route);
+
+/* ---------- scroll motion: everything below follows scroll position ---------- */
+const still = window.matchMedia('(prefers-reduced-motion: reduce)');
+let fx = [];
+/* videos play only while on screen, never under reduced motion */
+const vio = new IntersectionObserver(es => {
+  for (const e of es) {
+    const v = e.target;
+    if (e.isIntersecting && !still.matches) { if (v.preload === 'none') v.preload = 'auto'; const pr = v.play(); if (pr) pr.catch(() => {}); }
+    else v.pause();
+  }
+}, { rootMargin: '200px 0px' });
+function collect() {
+  fx = Array.from(document.querySelectorAll('main:not([hidden]) [data-fx]'));
+  vio.disconnect();
+  for (const v of document.querySelectorAll('video')) { v.muted = true; if (v.closest('main').hidden) v.pause(); else vio.observe(v); }
+}
+const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+const ease = t => 1 - Math.pow(1 - t, 3);
+const inOut = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+function enterP(el, span = 0.75) { const r = el.getBoundingClientRect(); return clamp((innerHeight - r.top) / (innerHeight * span)); }
+function pinP(sec) { const r = sec.getBoundingClientRect(); return clamp(-r.top / Math.max(1, sec.offsetHeight - innerHeight)); }
+let drift = 0, lastT = 0;
+function apply(now) {
+  if (still.matches) return;
+  const vh = innerHeight, vw = innerWidth, y = scrollY;
+  if (!$('home').hidden) {
+    const hp = clamp(y / (vh * 0.9));
+    for (const el of fx) {
+      const k = el.dataset.fx;
+      if (k === 'heroTitle') { el.style.transform = 'translateY(' + (-hp * 48) + 'px) scale(' + (1 - hp * 0.14) + ')'; el.style.opacity = 1 - hp * 0.6; }
+      else if (k === 'ctaTitle') { const p = ease(enterP(el, 0.75)); el.style.transform = 'scale(' + (0.82 + p * 0.18) + ')'; }
+    }
+    /* showreel: the mosaic zooms until the centre slot fills the screen */
+    const reel = $('reel'), m = $('mosaic'), tile = $('reelTile'), rp = pinP(reel);
+    const p = inOut(clamp(rp / 0.8));
+    const sEnd = Math.max(vw / tile.offsetWidth, vh / tile.offsetHeight) * 1.01;
+    m.style.transform = 'scale(' + (1 + (sEnd - 1) * p) + ')';
+    tile.style.borderRadius = (14 * (1 - p)) + 'px';
+    for (const t of m.children) if (t !== tile) { t.style.opacity = 1 - p; const v = t.querySelector('video'); if (v) v.style.transform = 'scale(' + (1 + p * 0.35) + ')'; }
+    $('reelLive').style.opacity = 1 - clamp(p * 2.5);
+    const cp = clamp((rp - 0.8) / 0.14);
+    $('reelcap').style.opacity = cp;
+    $('reelcap').style.transform = 'translateY(' + ((1 - ease(cp)) * 40) + 'px)';
+    /* works: vertical scroll moves the row sideways; the card nearest the centre is fully zoomed out */
+    const works = $('works'), tr = $('track');
+    const dist = Math.max(0, tr.scrollWidth - vw);
+    if (works.dataset.h != dist) { works.style.height = (vh + dist) + 'px'; works.dataset.h = dist; }
+    const wp = pinP(works);
+    tr.style.transform = 'translateX(' + (-wp * dist) + 'px)';
+    $('wbar').style.width = (wp * 100) + '%';
+    for (const card of tr.children) {
+      const r = card.getBoundingClientRect();
+      const c = clamp(1 - Math.abs((r.left + r.width / 2) - vw / 2) / (vw * 0.75));
+      card.querySelector('.in').style.transform = 'scale(' + (1.16 - c * 0.16) + ')';
+      card.style.transform = 'translateY(' + ((1 - c) * 32) + 'px)';
+    }
+    /* programs: two rows slide opposite ways, faster while scrolling */
+    const dt = lastT ? Math.min(64, now - lastT) : 16;
+    drift += dt * 0.02;
+    const r1 = $('row1'), r2 = $('row2'), w1 = r1.scrollWidth / 3, w2 = r2.scrollWidth / 3;
+    const off = y * 0.5 + drift;
+    r1.style.transform = 'translateX(' + (-(off % w1)) + 'px)';
+    r2.style.transform = 'translateX(' + (-w2 + (off % w2)) + 'px)';
+    $('stepRail').style.width = (clamp(enterP($('stepsBox'), 0.8)) * 100) + '%';
+  } else {
+    const hp = clamp(y / (vh * 0.6));
+    for (const el of fx) {
+      const k = el.dataset.fx;
+      if (k === 'pfTitle') { el.style.transform = 'scale(' + (1 - hp * 0.28) + ')'; el.style.opacity = 1 - hp * 0.5; }
+      else if (k === 'pcard') {
+        const pp = ease(enterP(el, 0.7));
+        el.style.transform = 'translateY(' + ((1 - pp) * 64) + 'px) scale(' + (0.9 + pp * 0.1) + ')';
+        const r = el.getBoundingClientRect();
+        const c = clamp(1 - Math.abs((r.top + r.height / 2) - vh / 2) / vh);
+        el.querySelector('.in').style.transform = 'scale(' + (1.14 - c * 0.14) + ')';
+      }
+    }
+  }
+  lastT = now;
+}
+let queued = false;
+function tick() { if (!queued) { queued = true; requestAnimationFrame(t => { queued = false; apply(t); }); } }
+function loop(t) { if (!still.matches && !$('home').hidden) apply(t); requestAnimationFrame(loop); }
+function mode() {
+  document.documentElement.classList.toggle('still', still.matches);
+  collect();
+  if (still.matches) {
+    $('works').style.height = ''; $('works').dataset.h = '';
+    for (const el of document.querySelectorAll('[style*="transform"],[style*="opacity"]'))
+      if (!el.closest('svg')) { el.style.transform = ''; el.style.opacity = ''; }
+    $('wbar').style.width = '100%'; $('stepRail').style.width = '100%';
+  }
+  tick();
+}
+still.addEventListener('change', mode);
+addEventListener('scroll', tick, { passive: true });
+addEventListener('resize', () => { $('works').dataset.h = ''; tick(); });
+drawPf();
+mode();
+route();
+requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>
